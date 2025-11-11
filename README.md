@@ -1,13 +1,39 @@
 
-# Quiz-App
+🧠 Quiz App
+A simple, responsive, and interactive quiz application built using HTML, CSS, and JavaScript — perfect for testing knowledge and having fun!
 
-Your task is to design and implement a Quiz application that meets the following requirements:
+🚀 Features
+✅ Multiple-choice questions
 
-- The UI should resemble the example shown [here](https://utfs.io/f/032c6baa-e76a-4e26-b6b2-f6a105c15f03-pym7du.webm)
+🎯 Instant score calculation
 
-- display the result after submitting the quiz.
+🖼️ Clean and responsive UI
 
-- you don't need to use api or backend, use data mentioned in `data.js`
+🔄 No backend required — fully client-side
+
+📁 Easy to customize questions via data.js
+
+🛠️ Tech Stack
+HTML-> Structure & Markup
+CSS	-> Styling & Layout
+JavaScript-> Logic & Interactivity
+
+📂 Project Structure
+Quiz-app/
+├── index.html       # Main HTML file
+├── style.css        # Styling for the app
+├── data.js          # Quiz questions and answers
+└── script.js        # App logic and interactivity
+
+🧩 How to Use
+1. Clone the repository :- bash git clone https://github.com/sunnysingh02
+2. Open index.html in your browser No build tools or servers needed!
+3. Customize questions Edit data.js to add or modify quiz content.
 
 
-### Don't copy UI as it is, only take reference from it.
+✨ Customization Tips
+Change colors and fonts in style.css
+
+Add more questions in data.js
+
+Enhance logic in script.js (e.g., timer, categories, progress bar)
